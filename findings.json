@@ -1,0 +1,686 @@
+{
+  "profile": {
+    "aggregated_transaction": {
+      "rows": 3594,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "trans_type",
+        "trans_counts",
+        "amount"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "trans_type": "object",
+        "trans_counts": "int64",
+        "amount": "float64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "trans_type": 0,
+        "trans_counts": 0,
+        "amount": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 20,
+      "states": 36,
+      "trans_types": [
+        "Financial Services",
+        "Merchant payments",
+        "Others",
+        "Peer-to-peer payments",
+        "Recharge & bill payments"
+      ]
+    },
+    "aggregated_user": {
+      "rows": 6732,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "brand",
+        "user_counts",
+        "percentage"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "brand": "object",
+        "user_counts": "int64",
+        "percentage": "float64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "brand": 0,
+        "user_counts": 0,
+        "percentage": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 17,
+      "states": 36,
+      "brands": [
+        "Apple",
+        "Asus",
+        "COOLPAD",
+        "Gionee",
+        "HMD Global",
+        "Huawei",
+        "Infinix",
+        "Lava",
+        "Lenovo",
+        "Lyf",
+        "Micromax",
+        "Motorola",
+        "OnePlus",
+        "Oppo",
+        "Others",
+        "Realme",
+        "Samsung",
+        "Tecno",
+        "Vivo",
+        "Xiaomi"
+      ]
+    },
+    "map_transaction": {
+      "rows": 14636,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "district",
+        "trans_counts",
+        "amount"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "district": "object",
+        "trans_counts": "int64",
+        "amount": "float64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "district": 0,
+        "trans_counts": 0,
+        "amount": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 20,
+      "states": 36,
+      "districts": 723
+    },
+    "map_user": {
+      "rows": 14640,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "district",
+        "registered_user_counts"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "district": "object",
+        "registered_user_counts": "int64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "district": 0,
+        "registered_user_counts": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 20,
+      "states": 36,
+      "districts": 723
+    },
+    "top_transaction": {
+      "rows": 5920,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "district",
+        "trans_counts",
+        "amount"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "district": "object",
+        "trans_counts": "int64",
+        "amount": "float64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "district": 0,
+        "trans_counts": 0,
+        "amount": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 20,
+      "states": 36,
+      "districts": 364
+    },
+    "top_user": {
+      "rows": 5920,
+      "columns": [
+        "states",
+        "year",
+        "quarter",
+        "district",
+        "registered_user_counts"
+      ],
+      "dtypes": {
+        "states": "object",
+        "year": "int64",
+        "quarter": "int64",
+        "district": "object",
+        "registered_user_counts": "int64"
+      },
+      "nulls": {
+        "states": 0,
+        "year": 0,
+        "quarter": 0,
+        "district": 0,
+        "registered_user_counts": 0
+      },
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "periods": 20,
+      "states": 36,
+      "districts": 309
+    }
+  },
+  "relationships": {
+    "state_period_rows": 720,
+    "max_abs_diff": 0.0283203125,
+    "correlation": 1.0,
+    "reconciles": true,
+    "top_districts_per_state_period": {
+      "min": 1,
+      "max": 10,
+      "mean": 8.22
+    },
+    "user_coverage": {
+      "aggregated_user_last_period": "2022 Q1",
+      "map_user_last_period": "2022 Q4",
+      "aggregated_user_periods": 17,
+      "map_user_periods": 20
+    },
+    "totals": {
+      "agg_trans_amount": 121405928105735.48,
+      "agg_trans_counts": 71723727320,
+      "map_trans_amount": 121405928105735.62,
+      "agg_user_counts": 3460325192,
+      "map_user_counts": 4702018673,
+      "top_user_counts": 3159988593
+    }
+  },
+  "findings": {
+    "national": {
+      "first_period": "2018 Q1",
+      "last_period": "2022 Q4",
+      "first_amount": 171833431017.27786,
+      "last_amount": 18914888517976.88,
+      "first_counts": 134425599,
+      "last_counts": 12031197446,
+      "total_amount": 121405928105735.48,
+      "total_counts": 71723727320,
+      "amount_growth_x": 110.07688321182964,
+      "counts_growth_x": 89.5007910360883,
+      "cagr_pct": 169.04861638919778,
+      "avg_ticket": 1692.6884957341267,
+      "best_qoq_period": "2018 Q2",
+      "best_qoq_pct": 77.13329115604148,
+      "worst_qoq_period": "2020 Q2",
+      "worst_qoq_pct": -1.8897013102449511
+    },
+    "transaction_types": {
+      "latest_period": "2022 Q4",
+      "mix": {
+        "Peer-to-peer payments": {
+          "amount": 14578807841795.162,
+          "counts": 4459844529,
+          "share_pct": 77.07583276496361,
+          "ticket": 3268.904946573119
+        },
+        "Merchant payments": {
+          "amount": 3673585240609.312,
+          "counts": 6565670930,
+          "share_pct": 19.421659488597587,
+          "ticket": 559.5140663879284
+        },
+        "Recharge & bill payments": {
+          "amount": 649773522735.9758,
+          "counts": 991045610,
+          "share_pct": 3.4352490215230467,
+          "ticket": 655.6444185610951
+        },
+        "Others": {
+          "amount": 7361423614.197492,
+          "counts": 10013042,
+          "share_pct": 0.03891867301888208,
+          "ticket": 735.1835350533327
+        },
+        "Financial Services": {
+          "amount": 5360489222.231873,
+          "counts": 4623335,
+          "share_pct": 0.02834005189688121,
+          "ticket": 1159.4420958532905
+        }
+      },
+      "dominant": "Peer-to-peer payments",
+      "dominant_share_pct": 77.07583276496361
+    },
+    "states": {
+      "count": 36,
+      "top10": {
+        "telangana": {
+          "amount": 16522924338545.316,
+          "counts": 9143814959,
+          "share_pct": 13.60965201316618,
+          "ticket": 1807.0055455663248
+        },
+        "maharashtra": {
+          "amount": 14771332714776.672,
+          "counts": 10389479956,
+          "share_pct": 12.16689575645099,
+          "ticket": 1421.7586228891198
+        },
+        "karnataka": {
+          "amount": 13874332400299.375,
+          "counts": 9570042576,
+          "share_pct": 11.428051839623405,
+          "ticket": 1449.7670506810266
+        },
+        "andhra-pradesh": {
+          "amount": 11584751709187.836,
+          "counts": 5321987775,
+          "share_pct": 9.54216312987483,
+          "ticket": 2176.7715746374174
+        },
+        "rajasthan": {
+          "amount": 9110359753665.236,
+          "counts": 5130073858,
+          "share_pct": 7.504048522021753,
+          "ticket": 1775.8730197340633
+        },
+        "uttar-pradesh": {
+          "amount": 8179116124944.862,
+          "counts": 4636625871,
+          "share_pct": 6.7369989691289724,
+          "ticket": 1764.0233118875383
+        },
+        "madhya-pradesh": {
+          "amount": 7026999292814.814,
+          "counts": 4463695860,
+          "share_pct": 5.788019911758199,
+          "ticket": 1574.255843859132
+        },
+        "bihar": {
+          "amount": 5649345088706.72,
+          "counts": 2745429444,
+          "share_pct": 4.653269553515181,
+          "ticket": 2057.727289642458
+        },
+        "delhi": {
+          "amount": 5111844076155.952,
+          "counts": 3274904754,
+          "share_pct": 4.210539102920837,
+          "ticket": 1560.9138158635901
+        },
+        "west-bengal": {
+          "amount": 4969909303386.682,
+          "counts": 2687915807,
+          "share_pct": 4.093629842406264,
+          "ticket": 1848.982505495077
+        }
+      },
+      "top3_share_pct": 37.204599609240574,
+      "top5_share_pct": 54.25081126113716,
+      "leader": "telangana",
+      "leader_share_pct": 13.60965201316618,
+      "highest_ticket_state": "ladakh",
+      "highest_ticket": 3234.675040488951,
+      "lowest_ticket_state": "dadra-&-nagar-haveli-&-daman-&-diu",
+      "lowest_ticket": 1304.2437589128187
+    },
+    "districts": {
+      "count": 723,
+      "top10": [
+        {
+          "state": "karnataka",
+          "district": "bengaluru urban district",
+          "amount": 7823462562439.412,
+          "counts": 6113671490,
+          "ticket": 1279.6668213586681
+        },
+        {
+          "state": "telangana",
+          "district": "hyderabad district",
+          "amount": 7736240396716.749,
+          "counts": 4525556746,
+          "ticket": 1709.456058319139
+        },
+        {
+          "state": "maharashtra",
+          "district": "pune district",
+          "amount": 4515687751886.355,
+          "counts": 3761550602,
+          "ticket": 1200.4857117927336
+        },
+        {
+          "state": "rajasthan",
+          "district": "jaipur district",
+          "amount": 4036182525767.1885,
+          "counts": 2444450271,
+          "ticket": 1651.161643029059
+        },
+        {
+          "state": "telangana",
+          "district": "rangareddy district",
+          "amount": 1963870440475.5034,
+          "counts": 1202708137,
+          "ticket": 1632.8736624116673
+        },
+        {
+          "state": "delhi",
+          "district": "central district",
+          "amount": 1946607347393.2708,
+          "counts": 1303880149,
+          "ticket": 1492.9342615471253
+        },
+        {
+          "state": "bihar",
+          "district": "patna district",
+          "amount": 1821164006748.402,
+          "counts": 994546066,
+          "ticket": 1831.150983355659
+        },
+        {
+          "state": "madhya-pradesh",
+          "district": "bhopal district",
+          "amount": 1747505549064.372,
+          "counts": 1237597260,
+          "ticket": 1412.0147204142745
+        },
+        {
+          "state": "telangana",
+          "district": "medchal malkajgiri district",
+          "amount": 1653635433626.4175,
+          "counts": 1019115577,
+          "ticket": 1622.618151411513
+        },
+        {
+          "state": "andhra-pradesh",
+          "district": "visakhapatnam district",
+          "amount": 1609890632007.2717,
+          "counts": 851575387,
+          "ticket": 1890.4851603082695
+        }
+      ],
+      "leader": "bengaluru urban district",
+      "leader_state": "karnataka",
+      "leader_amount": 7823462562439.412
+    },
+    "users": {
+      "first_period": "2018 Q1",
+      "last_period": "2022 Q4",
+      "first_users": 46877653,
+      "last_users": 433946553,
+      "growth_x": 9.257002542341443,
+      "cagr_pct": 59.75977825016108,
+      "aggregated_user_last_period": "2022 Q1",
+      "note": "aggregated_user stops at 2022 Q1; map_user covers all 20 quarters and is used for the full user trend."
+    },
+    "brands": {
+      "count": 20,
+      "top10": {
+        "Xiaomi": {
+          "users": 869562617,
+          "share_pct": 25.129505718432487
+        },
+        "Samsung": {
+          "users": 671603711,
+          "share_pct": 19.408687731219455
+        },
+        "Vivo": {
+          "users": 625415019,
+          "share_pct": 18.07387988984129
+        },
+        "Oppo": {
+          "users": 420250245,
+          "share_pct": 12.144819393610334
+        },
+        "Others": {
+          "users": 282950234,
+          "share_pct": 8.17698390469655
+        },
+        "Realme": {
+          "users": 219973222,
+          "share_pct": 6.35701010149453
+        },
+        "Apple": {
+          "users": 95947314,
+          "share_pct": 2.7727831540753063
+        },
+        "Motorola": {
+          "users": 73340734,
+          "share_pct": 2.1194751917986787
+        },
+        "OnePlus": {
+          "users": 63677211,
+          "share_pct": 1.8402088667046872
+        },
+        "Huawei": {
+          "users": 57129693,
+          "share_pct": 1.6509920261852662
+        }
+      },
+      "leader": "Xiaomi",
+      "leader_share_pct": 25.129505718432487,
+      "top3_share_pct": 62.612073339493236
+    },
+    "ticket": {
+      "overall": 1692.6884957341267,
+      "first": 1278.2790799933714,
+      "last": 1572.1534454798173,
+      "min": 1278.2790799933714,
+      "max": 1919.3087852351414,
+      "by_type_latest": {
+        "Peer-to-peer payments": 3268.904946573119,
+        "Merchant payments": 559.5140663879284,
+        "Recharge & bill payments": 655.6444185610951,
+        "Others": 735.1835350533327,
+        "Financial Services": 1159.4420958532905
+      }
+    },
+    "per_user": {
+      "period": "2022 Q4",
+      "national_txn_per_user": 27.7250674370491,
+      "national_value_per_user": 43588.06029731726,
+      "top5_value_per_user": {
+        "telangana": 116082.33300386916,
+        "madhya-pradesh": 56864.98120306014,
+        "rajasthan": 53454.674258507766,
+        "karnataka": 52783.453342679524,
+        "andhra-pradesh": 51289.66312934905
+      },
+      "top5_txn_per_user": {
+        "telangana": 70.91829638794341,
+        "madhya-pradesh": 39.226291751687754,
+        "karnataka": 38.21633812798943,
+        "delhi": 32.68197078066187,
+        "rajasthan": 31.757307245502968
+      }
+    },
+    "correlation": {
+      "level_r": 0.8632290912549894,
+      "level_spearman": 0.9786357786357787,
+      "level_log_r": 0.9877141867529627,
+      "growth_r": 0.009020565455709815,
+      "growth_spearman": 0.010553410553410554,
+      "states_compared": 36,
+      "interpretation": "Scale is user-driven (level r = 0.86, log r = 0.99) but growth rates are uncorrelated (r = 0.01) \u2014 states that added users fastest did not add value fastest, so per-user monetisation, not headcount, is the differentiator."
+    },
+    "top_transaction_latest": {
+      "period": "2022 Q4",
+      "top10": [
+        {
+          "state": "telangana",
+          "district": "hyderabad",
+          "amount": 1753799022390.873,
+          "counts": 1133829812
+        },
+        {
+          "state": "karnataka",
+          "district": "bengaluru urban",
+          "amount": 1092079302011.888,
+          "counts": 876647100
+        },
+        {
+          "state": "rajasthan",
+          "district": "jaipur",
+          "amount": 635458549842.8215,
+          "counts": 404922774
+        },
+        {
+          "state": "maharashtra",
+          "district": "pune",
+          "amount": 590334491443.0928,
+          "counts": 544687754
+        },
+        {
+          "state": "delhi",
+          "district": "central delhi",
+          "amount": 386107883617.5307,
+          "counts": 280960656
+        },
+        {
+          "state": "bihar",
+          "district": "patna",
+          "amount": 352393762150.454,
+          "counts": 217434851
+        },
+        {
+          "state": "madhya-pradesh",
+          "district": "chhindwara",
+          "amount": 350638062974.8574,
+          "counts": 245710341
+        },
+        {
+          "state": "maharashtra",
+          "district": "mumbai suburban",
+          "amount": 310278216439.5166,
+          "counts": 248827345
+        },
+        {
+          "state": "telangana",
+          "district": "rangareddy",
+          "amount": 295773661437.6938,
+          "counts": 191136402
+        },
+        {
+          "state": "west-bengal",
+          "district": "kolkata",
+          "amount": 280225478481.8703,
+          "counts": 151040298
+        }
+      ]
+    },
+    "concentration": {
+      "states_for_50pct": 5,
+      "states_for_80pct": 11,
+      "total_states": 36
+    }
+  }
+}
